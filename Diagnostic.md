@@ -1,675 +1,82 @@
-$ dumpsys media.player
- 6 registered handlers:
-  8: CCodecWatchdog: 55 messages processed, delivering 0, current msg 0, current msg durationUs 0
-  133: <stale>
-  141: <stale>
-  142: <stale>
-  143: <stale>
-  144: <stale>
+$ logcat -d | grep -E "StreamNextPlayer|ExoPlayer|PlaybackException|MesonHwc|DMABUF|ready-group" | tail -80
+12-28 16:29:20.549   715  1809 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:29:26.182   715   750 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:34:33.241   715  2911 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:35:06.968   715   922 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:35:16.282   715  1046 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:35:22.102   715  1046 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:36:03.309   715  1046 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:36:52.409   715  2559 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:48:43.669   715   963 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:48:47.152   715   962 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:48:51.015   715  1098 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:48:52.267   715   962 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:49:00.819   715   962 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:49:36.952   715  1961 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:51:12.216   715  3585 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 16:52:08.477   715  1046 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 17:07:09.260   715  3585 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 17:43:16.251   715  2847 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 17:43:27.287   715  1717 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 17:57:07.291   715   962 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 17:57:07.803   413   481 E MesonHwc: waitVBlank failed crtc[61]ret[-1]
+12-28 17:57:07.803   413   481 E MesonHwc: wait for hw vsync error:-1
+12-28 17:57:07.900   413   480 D MesonHwc: ERR: PLEASE FIX NON-IMPLEMENT FUN(update).
+12-28 17:57:07.921   413   563 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-28 17:57:07.921   413   563 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-28 17:57:08.463   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 17:57:08.463   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:08.463   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:08.534  3188  3188 I ExoPlayerImpl: Release 77c535 [AndroidXMedia3/1.5.1] [sabrina, Chromecast, Google, 34] [media3.common, media3.ui, media3.exoplayer, media3.decoder, media3.datasource.okhttp, media3.datasource, media3.extractor, media3.decoder.ffmpeg]
+12-28 17:57:08.673  3188  3188 W ExoPlayerImplInternal: Ignoring messages sent after release.
+12-28 17:57:43.941   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 17:57:43.941   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:43.941   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:44.441   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 17:57:44.441   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:44.441   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:49.758   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 17:57:49.758   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:49.758   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:50.348   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 17:57:50.348   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:50.348   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:50.349   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 17:57:50.349   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:57:50.350   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:59:12.027   715  3585 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 17:59:19.021   413   480 D MesonHwc: ERR: PLEASE FIX NON-IMPLEMENT FUN(update).
+12-28 17:59:19.036   413   563 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-28 17:59:19.036   413   563 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-28 17:59:54.839   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 17:59:54.839   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:59:54.839   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 17:59:55.483   413   480 D MesonHwc: ERR: PLEASE FIX NON-IMPLEMENT FUN(update).
+12-28 17:59:55.499   413   563 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-28 17:59:55.500   413   563 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-28 18:00:03.225   715  1882 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 18:00:03.546   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 18:00:03.546   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 18:00:03.546   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 18:00:05.058   715  2913 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 18:00:14.289   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 18:00:14.290   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 18:00:14.290   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 18:00:14.293   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 18:00:14.293   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 18:00:14.293   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 18:00:20.102   715  1030 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1920x1080 ROTATION_0}
+12-28 18:00:20.867 17091 17091 I ExoPlayerImpl: Init f680b7f [AndroidXMedia3/1.5.1] [sabrina, Chromecast, Google, 34]
+12-28 18:00:21.617   412   412 E DMABUFHEAPS: Unable to allocate from DMA-BUF heap: heap-gfx: Out of memory
+12-28 18:00:21.617   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 18:00:21.617   412   412 E DMABUFHEAPS: No ion heap of name heap-gfx exists
+12-28 18:00:24.940   413   481 E MesonHwc: waitVBlank failed crtc[61]ret[-1]
+12-28 18:00:24.940   413   481 E MesonHwc: wait for hw vsync error:-1
+12-28 18:00:25.073   413   480 D MesonHwc: ERR: PLEASE FIX NON-IMPLEMENT FUN(update).
+12-28 18:00:25.093   413   563 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-28 18:00:25.094   413   563 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-28 18:00:30.663 17091 17205 D C2Store : debug.c2.use_dmabufheaps set, forcing DMABUF Heaps
+12-28 18:00:30.663 17091 17205 D C2Store : Using DMABUF Heaps
+12-28 18:00:30.664 17091 17205 I DMABUFHEAPS: Using : Non-legacy ION heaps
+12-28 18:00:30.677 17091 17205 I DMABUFHEAPS: Using DMA-BUF heap named: system
 
-Decoder infos by media types:
-=============================
-
-Media type 'audio/3gpp':
-  Decoder "c2.android.amrnb.decoder" supports
-    aliases: [
-      "OMX.google.amrnb.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "4750-12200"
-        string max-channel-count = "1"
-        string sample-rate-ranges = "8000"
-      }
-
-Media type 'audio/amr-wb':
-  Decoder "c2.android.amrwb.decoder" supports
-    aliases: [
-      "OMX.google.amrwb.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "6600-23850"
-        string max-channel-count = "1"
-        string sample-rate-ranges = "16000"
-      }
-
-Media type 'audio/flac':
-  Decoder "c2.android.flac.decoder" supports
-    aliases: [
-      "OMX.google.flac.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "1-21000000"
-        string max-channel-count = "8"
-        string sample-rate-ranges = "1-655350"
-      }
-
-Media type 'audio/g711-alaw':
-  Decoder "c2.android.g711.alaw.decoder" supports
-    aliases: [
-      "OMX.google.g711.alaw.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "64000"
-        string max-channel-count = "6"
-        string sample-rate-ranges = "8000-48000"
-      }
-
-Media type 'audio/g711-mlaw':
-  Decoder "c2.android.g711.mlaw.decoder" supports
-    aliases: [
-      "OMX.google.g711.mlaw.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "64000"
-        string max-channel-count = "6"
-        string sample-rate-ranges = "8000-48000"
-      }
-
-Media type 'audio/mp4a-latm':
-  Decoder "c2.android.aac.decoder" supports
-    aliases: [
-      "OMX.google.aac.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: [
-          2/    0 (LC/??),
-          5/    0 (HE/??),
-         29/    0 (HE_PS/??),
-         23/    0 (LD/??),
-         39/    0 (ELD/??),
-         20/    0 (ERScalable/??),
-         42/    0 (XHE/??) ]
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "8000-960000"
-        string max-channel-count = "8"
-        string sample-rate-ranges = "7350,8000,11025,12000,16000,22050,24000,32000,44100,48000"
-      }
-
-Media type 'audio/mpeg':
-  Decoder "c2.android.mp3.decoder" supports
-    aliases: [
-      "OMX.google.mp3.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "8000-320000"
-        string max-channel-count = "2"
-        string sample-rate-ranges = "8000,11025,12000,16000,22050,24000,32000,44100,48000"
-      }
-
-Media type 'audio/opus':
-  Decoder "c2.android.opus.decoder" supports
-    aliases: [
-      "OMX.google.opus.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "6000-510000"
-        string max-channel-count = "8"
-        string sample-rate-ranges = "8000,12000,16000,24000,48000"
-      }
-
-Media type 'audio/raw':
-  Decoder "c2.android.raw.decoder" supports
-    aliases: [
-      "OMX.google.raw.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "1-10000000"
-        string max-channel-count = "8"
-        string sample-rate-ranges = "8000-192000"
-      }
-
-Media type 'audio/vorbis':
-  Decoder "c2.android.vorbis.decoder" supports
-    aliases: [
-      "OMX.google.vorbis.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "32000-500000"
-        string max-channel-count = "8"
-        string sample-rate-ranges = "8000-96000"
-      }
-
-Media type 'video/3gpp':
-  Decoder "c2.android.h263.decoder" supports
-    aliases: [
-      "OMX.google.h263.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/   16 (Baseline/45),
-          1/    8 (Baseline/40),
-          8/   16 (ISWV2/45),
-          8/    8 (ISWV2/40) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string alignment = "2x2"
-        string bitrate-range = "1-384000"
-        int32_t feature-adaptive-playback = 0
-        string measured-frame-rate-176x144-range = "642-645"
-        string measured-frame-rate-352x288-range = "427-427"
-        string size-range = "2x2-352x288"
-      }
-
-Media type 'video/av01':
-  Decoder "c2.android.av1.decoder" supports
-    aliases: []
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/32768 (Main8/5.3),
-       4096/32768 (Main10HDR10/5.3),
-       8192/32768 (Main10HDRPlus/5.3),
-          2/32768 (Main10/5.3) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string alignment = "1x1"
-        string bitrate-range = "1-5000000"
-        string block-count-range = "1-2025"
-        string block-size = "16x16"
-        string blocks-per-second-range = "1-60750"
-        int32_t feature-adaptive-playback = 0
-        string measured-frame-rate-352x288-range = "160-163"
-        string size-range = "2x2-720x720"
-      }
-
-Media type 'video/avc':
-  Decoder "c2.android.avc.decoder" supports
-    aliases: [
-      "OMX.google.h264.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-      65536/65536 (ConstrainedBaseline/5.2),
-          1/65536 (Baseline/5.2),
-          2/65536 (Main/5.2),
-      524288/65536 (ConstrainedHigh/5.2),
-          8/65536 (High/5.2) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string measured-frame-rate-1280x720-range = "46-47"
-        string measured-frame-rate-1920x1080-range = "21-21"
-        string measured-frame-rate-320x240-range = "297-299"
-        string measured-frame-rate-720x480-range = "114-115"
-        string alignment = "2x2"
-        string bitrate-range = "1-40000000"
-        string block-count-range = "1-16384"
-        string block-size = "16x16"
-        string blocks-per-second-range = "1-491520"
-        int32_t feature-adaptive-playback = 0
-        string size-range = "2x2-2048x2048"
-      }
-
-Media type 'video/hevc':
-  Decoder "c2.android.hevc.decoder" supports
-    aliases: [
-      "OMX.google.hevc.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/524288 (Main/High 5.2),
-          4/524288 (MainStill/High 5.2) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string measured-frame-rate-1280x720-range = "70-71"
-        string measured-frame-rate-352x288-range = "277-278"
-        string measured-frame-rate-640x360-range = "163-163"
-        string measured-frame-rate-720x480-range = "150-152"
-        string alignment = "2x2"
-        string bitrate-range = "1-5000000"
-        string block-count-range = "1-65536"
-        string block-size = "8x8"
-        string blocks-per-second-range = "1-491520"
-        int32_t feature-adaptive-playback = 0
-        string size-range = "2x2-2048x2048"
-      }
-
-Media type 'video/mp4v-es':
-  Decoder "c2.android.mpeg4.decoder" supports
-    aliases: [
-      "OMX.google.mpeg4.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/  256 (Simple/6) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string alignment = "2x2"
-        string bitrate-range = "1-40000000"
-        string block-count-range = "1-14400"
-        string blocks-per-second-range = "1-432000"
-        int32_t feature-adaptive-playback = 0
-        string measured-frame-rate-1280x720-range = "111-111"
-        string measured-frame-rate-176x144-range = "713-718"
-        string measured-frame-rate-480x360-range = "394-396"
-        string size-range = "2x2-1920x1920"
-      }
-
-Media type 'video/x-vnd.on2.vp8':
-  Decoder "c2.amlogic.vp8.decoder.sw" supports
-    aliases: []
-    attributes: 0xa: [
-      encoder: 0,
-      vendor: 1,
-      software-only: 0,
-      hw-accelerated: 1 ]
-    owner: "codec2::default"
-    rank: 16
-    profile/levels: [
-          1/    1 (Main/V0) ]
-    colors: [
-      0x7f000789 (Surface),
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar) ]
-    details: AMessage(what = 0x00000000) = {
-        string alignment = "2x2"
-        string bitrate-range = "1-40000000"
-        string block-count-range = "1-8160"
-        string block-size = "16x16"
-        string blocks-per-second-range = "1-500000"
-        int32_t feature-adaptive-playback = 0
-        string max-concurrent-instances = "2"
-        string measured-frame-rate-1280x720-range = "106-106"
-        string measured-frame-rate-1920x1080-range = "43-43"
-        string measured-frame-rate-320x180-range = "270-270"
-        string measured-frame-rate-640x360-range = "226-228"
-        string performance-point-1920x1080-range = "30-30"
-        string size-range = "2x2-2048x2048"
-      }
-  Decoder "c2.android.vp8.decoder" supports
-    aliases: [
-      "OMX.google.vp8.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/    1 (Main/V0) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string measured-frame-rate-1280x720-range = "39-40"
-        string measured-frame-rate-1920x1080-range = "16-16"
-        string measured-frame-rate-320x180-range = "403-405"
-        string measured-frame-rate-640x360-range = "162-163"
-        string alignment = "1x1"
-        string bitrate-range = "1-40000000"
-        string block-count-range = "1-8192"
-        string block-size = "16x16"
-        string blocks-per-second-range = "1-1000000"
-        int32_t feature-adaptive-playback = 0
-        string size-range = "2x2-2048x2048"
-      }
-
-Media type 'video/x-vnd.on2.vp9':
-  Decoder "c2.android.vp9.decoder" supports
-    aliases: [
-      "OMX.google.vp9.decoder" ]
-    attributes: 0x4: [
-      encoder: 0,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/  256 (0/5),
-          4/  256 (2/5),
-       4096/  256 (2HDR/5),
-      16384/  256 (2HDRPlus/5) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string measured-frame-rate-1280x720-range = "66-67"
-        string measured-frame-rate-320x180-range = "285-287"
-        string measured-frame-rate-640x360-range = "144-145"
-        string alignment = "1x1"
-        string bitrate-range = "1-5000000"
-        string block-count-range = "1-3600"
-        string block-size = "16x16"
-        string blocks-per-second-range = "1-108000"
-        int32_t feature-adaptive-playback = 0
-        string size-range = "2x2-1280x1280"
-      }
-
-
-Encoder infos by media types:
-=============================
-
-Media type 'audio/3gpp':
-  Encoder "c2.android.amrnb.encoder" supports
-    aliases: [
-      "OMX.google.amrnb.encoder" ]
-    attributes: 0x5: [
-      encoder: 1,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "4750-12200"
-        string feature-bitrate-modes = "CBR"
-        string max-channel-count = "1"
-        string sample-rate-ranges = "8000"
-      }
-
-Media type 'audio/amr-wb':
-  Encoder "c2.android.amrwb.encoder" supports
-    aliases: [
-      "OMX.google.amrwb.encoder" ]
-    attributes: 0x5: [
-      encoder: 1,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "6600-23850"
-        string feature-bitrate-modes = "CBR"
-        string max-channel-count = "1"
-        string sample-rate-ranges = "16000"
-      }
-
-Media type 'audio/flac':
-  Encoder "c2.android.flac.encoder" supports
-    aliases: [
-      "OMX.google.flac.encoder" ]
-    attributes: 0x5: [
-      encoder: 1,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "1-21000000"
-        string complexity-default = "5"
-        string complexity-range = "0-8"
-        string feature-bitrate-modes = "CQ"
-        string max-channel-count = "2"
-        string sample-rate-ranges = "1-655350"
-      }
-
-Media type 'audio/mp4a-latm':
-  Encoder "c2.android.aac.encoder" supports
-    aliases: [
-      "OMX.google.aac.encoder" ]
-    attributes: 0x5: [
-      encoder: 1,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: [
-          2/    0 (LC/??),
-          5/    0 (HE/??),
-         29/    0 (HE_PS/??),
-         23/    0 (LD/??),
-         39/    0 (ELD/??) ]
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "8000-960000"
-        string max-channel-count = "6"
-        string sample-rate-ranges = "8000,11025,12000,16000,22050,24000,32000,44100,48000"
-      }
-
-Media type 'audio/opus':
-  Encoder "c2.android.opus.encoder" supports
-    aliases: []
-    attributes: 0x5: [
-      encoder: 1,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 8
-    profile/levels: []
-    colors: []
-    details: AMessage(what = 0x00000000) = {
-        string bitrate-range = "500-512000"
-        string complexity-default = "5"
-        string complexity-range = "0-10"
-        string feature-bitrate-modes = "CBR,VBR"
-        string max-channel-count = "2"
-        string sample-rate-ranges = "8000,12000,16000,24000,48000"
-      }
-
-Media type 'video/3gpp':
-  Encoder "c2.android.h263.encoder" supports
-    aliases: [
-      "OMX.google.h263.encoder" ]
-    attributes: 0x5: [
-      encoder: 1,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/   16 (Baseline/45),
-          1/    8 (Baseline/40) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string alignment = "16x16"
-        string bitrate-range = "1-128000"
-        string measured-frame-rate-176x144-range = "450-450"
-        string size-range = "176x144-176x144"
-      }
-
-Media type 'video/av01':
-  Encoder "c2.android.av1.encoder" supports
-    aliases: []
-    attributes: 0x5: [
-      encoder: 1,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/  512 (Main8/4.1),
-          2/  512 (Main10/4.1) ]
-    colors: [
-      0x7f420888 (YUV420Flexible),
-      0x13 (YUV420Planar),
-      0x15 (YUV420SemiPlanar),
-      0x14 (YUV420PackedPlanar),
-      0x27 (YUV420PackedSemiPlanar),
-      0x7f000789 (Surface) ]
-    details: AMessage(what = 0x00000000) = {
-        string alignment = "2x2"
-        string bitrate-range = "1-5000000"
-        string block-count-range = "1-2025"
-        string block-size = "16x16"
-        string blocks-per-second-range = "1-60750"
-        string complexity-default = "0"
-        string complexity-range = "0-5"
-        string feature-bitrate-modes = "VBR,CBR,CQ"
-        string measured-frame-rate-1280x720-range = "17-18"
-        string measured-frame-rate-1920x1080-range = "6-6"
-        string measured-frame-rate-320x180-range = "74-74"
-        string measured-frame-rate-640x360-range = "15-16"
-        string quality-default = "80"
-        string quality-range = "0-100"
-        string quality-scale = "linear"
-        string size-range = "2x2-720x720"
-      }
-
-Media type 'video/avc':
-  Encoder "c2.android.avc.encoder" supports
-    aliases: [
-      "OMX.google.h264.encoder" ]
-    attributes: 0x5: [
-      encoder: 1,
-      vendor: 0,
-      software-only: 1,
-      hw-accelerated: 0 ]
-    owner: "codec2::software"
-    rank: 512
-    profile/levels: [
-          1/16384 (Baseline/5),
-      65536/16384 (ConstrainedBaseline/5),
-          2/1
