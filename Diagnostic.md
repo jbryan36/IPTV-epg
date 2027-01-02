@@ -352,4 +352,245 @@ $ logcat -v time | grep -E -i "ExoPlayer|MediaCodec|MediaCodecVideoRenderer|Deco
 01-02 19:19:35.076 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] Discard frames from previous generation.
 01-02 19:19:35.167 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] Ignoring stale input buffer done callback: last flush index = 42811, frameIndex = 42811
 01-02 19:19:36.487 D/MediaCodec( 7493): keep callback message for reclaim
+01-02 19:19:36.487 I/CCodecConfig( 7493): query failed after returning 12 values (BAD_INDEX)
+01-02 19:19:36.489 W/Codec2Client( 7493): query -- param skipped: index = 1342179345.
+01-02 19:19:36.489 W/Codec2Client( 7493): query -- param skipped: index = 2415921170.
+01-02 19:19:36.489 W/Codec2Client( 7493): query -- param skipped: index = 1610614798.
+01-02 19:19:36.521 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] Ignoring stale input buffer done callback: last flush index = 42843, frameIndex = 42840
+01-02 19:19:36.522 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] flushed work; ignored.
+01-02 19:19:36.522 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] Discard frames from previous generation.
+01-02 19:19:36.627 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] Ignoring stale input buffer done callback: last flush index = 42843, frameIndex = 42843
+01-02 19:19:43.908 D/MediaCodec( 7493): keep callback message for reclaim
+01-02 19:19:43.909 I/CCodecConfig( 7493): query failed after returning 12 values (BAD_INDEX)
+01-02 19:19:43.910 W/Codec2Client( 7493): query -- param skipped: index = 1342179345.
+01-02 19:19:43.910 W/Codec2Client( 7493): query -- param skipped: index = 2415921170.
+01-02 19:19:43.910 W/Codec2Client( 7493): query -- param skipped: index = 1610614798.
+01-02 19:19:43.948 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] flushed work; ignored.
+01-02 19:19:43.948 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] Discard frames from previous generation.
+01-02 19:19:44.069 D/CCodecBufferChannel( 7493): [c2.android.avc.decoder#876] Ignoring stale input buffer done callback: last flush index = 42984, frameIndex = 42984
+
+$ logcat -c
+
+$ logcat -v time | grep -E "mpv|StreamNextPlayer|AndroidRuntime|libc|DEBUG|MediaCodec"
+01-02 21:58:10.813 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:10.813 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:11.317 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:11.317 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:11.821 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:11.821 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:12.325 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:12.325 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:12.827 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:12.828 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:13.332 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:13.333 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:13.837 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:13.837 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:14.341 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:14.341 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:14.842 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:14.843 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:15.343 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:15.343 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:15.847 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:15.850 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:16.354 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:16.355 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:16.468 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:16.469 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:16.856 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:16.856 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:17.360 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:17.364 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:17.869 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:17.869 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:18.373 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:18.373 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:18.877 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:18.877 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:19.381 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:19.381 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:19.882 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:19.882 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:20.387 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:20.389 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:20.893 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:20.893 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:21.397 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:21.397 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:21.901 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:21.901 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:22.405 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:22.408 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:22.910 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:22.910 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:23.413 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:23.413 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:23.917 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:23.917 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:24.421 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:24.421 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:24.925 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:24.925 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:25.429 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:25.429 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:25.933 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:25.933 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:26.437 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:26.437 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:26.941 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:26.942 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:27.285 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:27.443 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:27.444 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:27.946 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:27.947 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:28.450 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:28.451 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:28.584 V/mpv     ( 8362): [cplayer:v] Set property: pause=false -> 1
+01-02 21:58:28.594 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:28.955 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:28.958 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:29.463 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:29.466 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:29.971 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:29.973 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:30.477 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:30.477 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:30.978 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:30.979 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:31.475 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:31.477 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:31.479 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:31.479 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:31.784 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:31.979 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:31.980 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:32.170 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:32.369 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:32.481 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:32.482 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:32.538 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:32.969 V/mpv     ( 8362): [cplayer:v] Set property: pause=true -> 1
+01-02 21:58:32.976 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:33.003 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:33.003 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:33.505 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:33.506 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:34.007 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:34.007 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:34.511 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:34.514 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:34.538 V/mpv     ( 8362): [cplayer:v] Set property: video-zoom=0.0 -> 1
+01-02 21:58:34.541 V/mpv     ( 8362): [cplayer:v] Set property: video-align-x=0.0 -> 1
+01-02 21:58:34.542 V/mpv     ( 8362): [cplayer:v] Set property: video-align-y=0.0 -> 1
+01-02 21:58:34.549 V/mpv     ( 8362): mpv_get_property(video-params/w) format 4 was unavailable
+01-02 21:58:34.549 V/mpv     ( 8362): mpv_get_property(video-params/h) format 4 was unavailable
+01-02 21:58:34.549 V/mpv     ( 8362): mpv_get_property(container-fps) format 5 was unavailable
+01-02 21:58:34.550 V/mpv     ( 8362): mpv_get_property(hwdec-current) format 1 was unavailable
+01-02 21:58:34.718 V/mpv     ( 8362): [vo/gpu:v] Resize: 1920x1080
+01-02 21:58:34.719 V/mpv     ( 8362): [vo/gpu:v] Window size: 1920x1080 (Borders: l=0 t=0 r=0 b=0)
+01-02 21:58:34.721 V/mpv     ( 8362): [vo/gpu:v] Video source: 1920x1080 (1:1)
+01-02 21:58:34.722 V/mpv     ( 8362): [vo/gpu:v] Video display: (0, 0) 1920x1080 -> (0, 0) 1920x1080
+01-02 21:58:34.725 V/mpv     ( 8362): [vo/gpu:v] Video scale: 1.000000/1.000000
+01-02 21:58:34.726 V/mpv     ( 8362): [vo/gpu:v] OSD borders: l=0 t=0 r=0 b=0
+01-02 21:58:34.728 V/mpv     ( 8362): [vo/gpu:v] Video borders: l=0 t=0 r=0 b=0
+01-02 21:58:34.729 V/mpv     ( 8362): [vo/gpu:v] Reported display depth: 10
+01-02 21:58:34.730 V/mpv     ( 8362): [vo/gpu:v] Resize: 1128x664
+01-02 21:58:34.731 V/mpv     ( 8362): [vo/gpu:v] Window size: 1128x664 (Borders: l=0 t=0 r=0 b=0)
+01-02 21:58:34.731 V/mpv     ( 8362): [vo/gpu:v] Video source: 1920x1080 (1:1)
+01-02 21:58:34.731 V/mpv     ( 8362): [vo/gpu:v] Video display: (0, 0) 1920x1080 -> (0, 0) 1128x664
+01-02 21:58:34.732 V/mpv     ( 8362): [vo/gpu:v] Video scale: 0.587500/0.614815
+01-02 21:58:34.732 V/mpv     ( 8362): [vo/gpu:v] OSD borders: l=0 t=0 r=0 b=0
+01-02 21:58:34.733 V/mpv     ( 8362): [vo/gpu:v] Video borders: l=0 t=0 r=0 b=0
+01-02 21:58:34.733 V/mpv     ( 8362): [vo/gpu:v] Reported display depth: 10
+01-02 21:58:34.734 V/mpv     ( 8362): [cplayer:v] Set property: android-surface-size="1128x664" -> 1
+01-02 21:58:35.015 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:35.016 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:35.520 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:35.523 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:36.033 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:36.033 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:36.538 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:36.541 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:37.042 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:37.042 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:37.433 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:37.434 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:37.543 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:37.543 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:37.584 V/mpv     ( 8362): [cplayer:v] Set property: video-zoom=0.0 -> 1
+01-02 21:58:37.585 V/mpv     ( 8362): [cplayer:v] Set property: video-align-x=0.0 -> 1
+01-02 21:58:37.586 V/mpv     ( 8362): [cplayer:v] Set property: video-align-y=0.0 -> 1
+01-02 21:58:37.609 V/mpv     ( 8362): [vo/gpu:v] Resize: 1128x664
+01-02 21:58:37.611 V/mpv     ( 8362): [vo/gpu:v] Window size: 1128x664 (Borders: l=0 t=0 r=0 b=0)
+01-02 21:58:37.612 V/mpv     ( 8362): [vo/gpu:v] Video source: 1920x1080 (1:1)
+01-02 21:58:37.613 V/mpv     ( 8362): [vo/gpu:v] Video display: (0, 0) 1920x1080 -> (0, 0) 1128x664
+01-02 21:58:37.613 V/mpv     ( 8362): [vo/gpu:v] Video scale: 0.587500/0.614815
+01-02 21:58:37.614 V/mpv     ( 8362): [vo/gpu:v] OSD borders: l=0 t=0 r=0 b=0
+01-02 21:58:37.615 V/mpv     ( 8362): [vo/gpu:v] Video borders: l=0 t=0 r=0 b=0
+01-02 21:58:37.616 V/mpv     ( 8362): [vo/gpu:v] Reported display depth: 10
+01-02 21:58:37.617 V/mpv     ( 8362): [vo/gpu:v] Resize: 1920x1080
+01-02 21:58:37.618 V/mpv     ( 8362): [vo/gpu:v] Window size: 1920x1080 (Borders: l=0 t=0 r=0 b=0)
+01-02 21:58:37.618 V/mpv     ( 8362): [vo/gpu:v] Video source: 1920x1080 (1:1)
+01-02 21:58:37.619 V/mpv     ( 8362): [vo/gpu:v] Video display: (0, 0) 1920x1080 -> (0, 0) 1920x1080
+01-02 21:58:37.620 V/mpv     ( 8362): [vo/gpu:v] Video scale: 1.000000/1.000000
+01-02 21:58:37.621 V/mpv     ( 8362): [vo/gpu:v] OSD borders: l=0 t=0 r=0 b=0
+01-02 21:58:37.622 V/mpv     ( 8362): [vo/gpu:v] Video borders: l=0 t=0 r=0 b=0
+01-02 21:58:37.622 V/mpv     ( 8362): [vo/gpu:v] Reported display depth: 10
+01-02 21:58:37.623 V/mpv     ( 8362): [cplayer:v] Set property: android-surface-size="1920x1080" -> 1
+01-02 21:58:37.685 V/mpv     ( 8362): [cplayer:v] Set property: aid=auto -> 1
+01-02 21:58:37.686 V/mpv     ( 8362): [cplayer:v] Set property: sid=auto -> 1
+01-02 21:58:37.687 V/mpv     ( 8362): [cplayer:v] Set property: http-header-fields= -> 1
+01-02 21:58:37.688 V/mpv     ( 8362): [cplayer:v] Set property: pause=false -> 1
+01-02 21:58:38.047 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:38.050 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:38.554 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:38.554 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:39.060 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:39.061 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:39.563 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:39.563 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:40.068 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:40.069 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:40.574 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:40.577 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:41.078 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:41.079 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:41.581 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:41.581 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:42.082 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:42.083 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:42.584 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:42.584 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:43.088 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:43.092 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:43.595 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:43.596 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:44.097 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:44.097 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:44.602 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:44.605 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:45.109 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:45.112 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:45.617 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:45.621 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:46.124 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:46.125 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:46.479 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:46.482 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:46.629 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:46.629 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:47.133 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:47.133 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:47.639 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:47.642 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:48.148 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:48.151 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:48.652 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:48.653 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:49.156 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:49.159 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
+01-02 21:58:49.662 V/mpv     ( 8362): mpv_get_property(time-pos) format 5 was unavailable
+01-02 21:58:49.666 V/mpv     ( 8362): mpv_get_property(duration) format 5 was unavailable
 
